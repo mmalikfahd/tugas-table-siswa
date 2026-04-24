@@ -6,7 +6,7 @@ function TableItem ({ nama, nilai_pekanan, nilai_bulanan, nilai_akhir, kehadiran
             <td>{nilai_pekanan}</td>
             <td>{nilai_bulanan}</td>
             <td>{nilai_akhir}</td>
-            <td>{kehadiran}%</td>
+            <td>{kehadiran}</td>
             <td>{statusKelulusan}</td>
         </tr>
    )

@@ -13,7 +13,7 @@ function App() {
 
 
   return (
-    <table>
+    <table border="1">
       <thead>
         <tr>
           <th>Nama</th>
